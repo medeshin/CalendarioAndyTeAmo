@@ -1,0 +1,13 @@
+Pon aqui tus fotos y videos con estos nombres:
+
+  dia-5.jpg    (Recuerdo favorito)
+  dia-12.mp4   (A seguir catando todas las cafeterias)
+  dia-13.jpg   (Foto de nuestra ultima cita)
+  dia-21.jpg   (Que harias?)
+
+Consejos:
+- Fotos en .jpg o .png (el formato HEIC del iPhone NO funciona: conviertelo a jpg).
+- Videos en .mp4 (H.264) y que pesen poco (idealmente menos de 20 MB).
+- Para agregar mas dias, en script.js agrega un 4.o elemento a ese dia, por ejemplo:
+  ["🎁","Titulo","Texto","media/dia-8.jpg"]
+- Si un archivo no existe, simplemente no se muestra nada.
